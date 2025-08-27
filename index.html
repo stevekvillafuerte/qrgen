@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Generator</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <img src="./resources/Logo.svg" alt="QRCODE">
+        <div class="input-wrapper">
+            <input type="text" placeholder="Enter an URL" id="input"> 
+            <button id="generate">QR code</button>
+        </div>  
+    </div>
+
+    <div class="res hide">
+        <img src="./resources/Logo.svg" alt="QRCODE">
+
+        <div id="qrcode">
+            
+        </div>
+        <div class="buttons">
+            <button id="download"><span>Download</span><img src="./resources/Load_circle_duotone.svg"></button>
+            <button id="share"><span>Share</span><img src="./resources/Load_circle_duotone.svg"></button>
+        </div>
+    </div>
+    
+    
+
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
